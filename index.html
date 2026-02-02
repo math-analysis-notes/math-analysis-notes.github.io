@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Конспект по мат. анализу Н.К. Исина</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header id="header">
+  <div class="left">
+    <button id="menuBtn" class="icon-btn">☰</button>
+    <h1 id="bookTitle">Конспект по мат. анализу Н.К. Исина</h1>
+  </div>
+
+  <form class="center" id="searchForm">
+    <input type="text" id="gotoPage" placeholder="Стр. / Название" />
+    <button type="submit" id="gotoBtn">Go</button>
+    <span id="pageIndicator">Обложка</span>
+  </form>
+
+  <div class="right">
+    <button id="zoomOut" class="icon-btn">−</button>
+    <button id="zoomIn" class="icon-btn">+</button>
+    <button id="fitWidth" class="icon-btn">Сброс</button>
+    <button id="themeToggle" class="icon-btn">🌓</button>
+  </div>
+</header>
+
+<aside id="sidebar">
+  <h3>Навигация</h3>
+  <ul id="thumbList"></ul>
+</aside>
+
+<main id="viewer"></main>
+
+<script src="app.js"></script>
+</body>
+</html>
